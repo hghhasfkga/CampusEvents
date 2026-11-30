@@ -18,6 +18,9 @@ import android.view.inputmethod.EditorInfo;
 import android.widget.CheckBox;
 import android.widget.Toast;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
+
 import com.example.campusevents.data.SessionManager;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
@@ -34,6 +37,22 @@ public class LoginActivity extends BaseActivity {
     private TextInputEditText passwordInput;
     private CheckBox rememberCheck;
 
+    private final ActivityResultLauncher<Intent> signUpLauncher =
+            registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
+                if (result.getResultCode() == RESULT_OK && result.getData() != null) {
+                    String email = result.getData().getStringExtra(SignUpActivity.EXTRA_EMAIL);
+                    if (email != null) {
+                        emailLayout.setError(null);
+                        passwordLayout.setError(null);
+                        emailInput.setText(email);
+                        passwordInput.setText("");
+                        passwordInput.requestFocus();
+                        Toast.makeText(this, R.string.toast_account_created,
+                                Toast.LENGTH_SHORT).show();
+                    }
+                }
+            });
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -49,6 +68,8 @@ public class LoginActivity extends BaseActivity {
         prefillFields();
 
         findViewById(R.id.button_login).setOnClickListener(view -> attemptLogin());
+        findViewById(R.id.button_signup).setOnClickListener(view ->
+                signUpLauncher.launch(new Intent(this, SignUpActivity.class)));
         passwordInput.setOnEditorActionListener((view, actionId, event) -> {
             if (actionId == EditorInfo.IME_ACTION_DONE) {
                 attemptLogin();
@@ -77,6 +98,7 @@ public class LoginActivity extends BaseActivity {
         String email = textOf(emailInput);
         String password = textOf(passwordInput);
         boolean valid = true;
+        boolean emailValid = false;
 
         if (email.isEmpty()) {
             emailLayout.setError(getString(R.string.error_email_required));
@@ -84,6 +106,8 @@ public class LoginActivity extends BaseActivity {
         } else if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
             emailLayout.setError(getString(R.string.error_email_invalid));
             valid = false;
+        } else {
+            emailValid = true;
         }
 
         if (password.isEmpty()) {
@@ -91,6 +115,9 @@ public class LoginActivity extends BaseActivity {
             valid = false;
         } else if (password.length() < 4) {
             passwordLayout.setError(getString(R.string.error_password_short));
+            valid = false;
+        } else if (emailValid && !SessionManager.validateCredentials(this, email, password)) {
+            passwordLayout.setError(getString(R.string.error_invalid_credentials));
             valid = false;
         }
 
@@ -101,7 +128,7 @@ public class LoginActivity extends BaseActivity {
         boolean remember = rememberCheck.isChecked();
         SessionManager.saveLogin(this, email, password, remember);
 
-        String displayName = SessionManager.getDisplayName(email);
+        String displayName = SessionManager.getDisplayName(this, email);
         Toast.makeText(this, getString(R.string.toast_welcome, displayName), Toast.LENGTH_SHORT).show();
 
         Intent intent = new Intent(this, EventListActivity.class);

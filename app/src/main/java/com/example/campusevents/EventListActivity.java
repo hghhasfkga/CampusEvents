@@ -94,7 +94,7 @@ public class EventListActivity extends BaseActivity {
         }
         displayName = getIntent().getStringExtra(EXTRA_DISPLAY_NAME);
         if (displayName == null) {
-            displayName = SessionManager.getDisplayName(email);
+            displayName = SessionManager.getDisplayName(this, email);
         }
 
         MaterialToolbar toolbar = findViewById(R.id.toolbar);

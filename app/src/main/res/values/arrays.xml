@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : arrays.xml
+  Description  : Listes centralisées (filières proposées à l'inscription).
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<resources>
+    <string-array name="signup_programs">
+        <item>Génie Informatique</item>
+        <item>Génie Civil</item>
+        <item>Génie Électrique</item>
+        <item>Génie Industriel</item>
+        <item>Finance et Audit</item>
+        <item>Management</item>
+    </string-array>
+</resources>

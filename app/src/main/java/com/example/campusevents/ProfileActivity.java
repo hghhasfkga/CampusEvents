@@ -43,7 +43,7 @@ public class ProfileActivity extends BaseActivity {
         if (email == null || email.isEmpty()) {
             email = SessionManager.getEmail(this);
         }
-        String displayName = SessionManager.getDisplayName(email);
+        String displayName = SessionManager.getDisplayName(this, email);
 
         TextView avatar = findViewById(R.id.text_avatar);
         TextView nameView = findViewById(R.id.text_profile_name);
@@ -53,7 +53,7 @@ public class ProfileActivity extends BaseActivity {
 
         avatar.setText(UiUtils.initials(displayName));
         nameView.setText(displayName);
-        programView.setText(SessionManager.getProgram(this));
+        programView.setText(SessionManager.getAccountProgram(this, email));
         emailView.setText(email.isEmpty() ? getString(R.string.profile_email) : email);
 
         notifications.setChecked(SessionManager.areNotificationsEnabled(this));

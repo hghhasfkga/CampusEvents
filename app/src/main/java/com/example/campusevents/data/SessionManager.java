@@ -26,6 +26,13 @@ public final class SessionManager {
     private static final String KEY_REMEMBER = "remember";
     private static final String KEY_PASSWORD = "password";
     private static final String KEY_NOTIFICATIONS = "notifications";
+    private static final String KEY_PROGRAM = "program";
+    private static final String KEY_ACCOUNT_PREFIX = "account_";
+    private static final String ACCOUNT_NAME = "_name";
+    private static final String ACCOUNT_PASSWORD = "_password";
+    private static final String ACCOUNT_PROGRAM = "_program";
+    private static final String DEMO_EMAIL = "etudiant@emsi.ma";
+    private static final String DEMO_PASSWORD = "campus2026";
 
     private SessionManager() {
     }
@@ -86,8 +93,62 @@ public final class SessionManager {
         return name.isEmpty() ? "Étudiant EMSI" : name;
     }
 
+    public static String getDisplayName(Context context, String email) {
+        String stored = prefs(context).getString(accountKey(email, ACCOUNT_NAME), "");
+        return stored.isEmpty() ? getDisplayName(email) : stored;
+    }
+
+    private static String accountKey(String email, String suffix) {
+        return KEY_ACCOUNT_PREFIX + normalizeEmail(email) + suffix;
+    }
+
+    private static String normalizeEmail(String email) {
+        return email == null ? "" : email.trim().toLowerCase(Locale.ROOT);
+    }
+
+    public static boolean hasAccount(Context context, String email) {
+        String key = normalizeEmail(email);
+        return !key.isEmpty() && (DEMO_EMAIL.equals(key)
+                || prefs(context).contains(accountKey(email, ACCOUNT_PASSWORD)));
+    }
+
+    public static boolean registerAccount(Context context, String name, String email,
+                                          String password, String program) {
+        if (hasAccount(context, email)) {
+            return false;
+        }
+        if (normalizeEmail(email).isEmpty()) {
+            return false;
+        }
+        prefs(context).edit()
+                .putString(accountKey(email, ACCOUNT_NAME), name.trim())
+                .putString(accountKey(email, ACCOUNT_PASSWORD), password)
+                .putString(accountKey(email, ACCOUNT_PROGRAM), program)
+                .apply();
+        return true;
+    }
+
+    public static boolean isDemoAccount(String email, String password) {
+        return DEMO_EMAIL.equals(normalizeEmail(email))
+                && DEMO_PASSWORD.equals(password);
+    }
+
+    public static boolean validateCredentials(Context context, String email, String password) {
+        if (isDemoAccount(email, password)) {
+            return true;
+        }
+        String stored = prefs(context).getString(
+                accountKey(email, ACCOUNT_PASSWORD), null);
+        return stored != null && stored.equals(password);
+    }
+
+    public static String getAccountProgram(Context context, String email) {
+        String program = prefs(context).getString(accountKey(email, ACCOUNT_PROGRAM), "");
+        return program.isEmpty() ? getProgram(context) : program;
+    }
+
     public static String getProgram(Context context) {
-        return prefs(context).getString("program", "Génie Informatique — 3ᵉ année");
+        return prefs(context).getString(KEY_PROGRAM, "Génie Informatique — 3ᵉ année");
     }
 
     public static boolean areNotificationsEnabled(Context context) {

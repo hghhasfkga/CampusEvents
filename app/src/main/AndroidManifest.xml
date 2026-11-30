@@ -2,7 +2,7 @@
 <!--
   Projet       : CampusEvents - Gestion des événements universitaires
   Fichier      : AndroidManifest.xml
-  Description  : Déclaration des six activités et de l'activité de démarrage.
+  Description  : Déclaration des sept activités et de l'activité de démarrage.
   Responsable(s) :
   - Ait bouhou Hamza
   - Belkoubbi Anas
@@ -31,6 +31,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false"
+            android:parentActivityName=".LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
 
         <activity
             android:name=".EventListActivity"

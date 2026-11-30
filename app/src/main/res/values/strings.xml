@@ -36,6 +36,21 @@
     <string name="error_password_short">Le mot de passe doit contenir au moins 4 caractères.</string>
     <string name="toast_welcome">Bienvenue, %1$s !</string>
 
+    <!-- Inscription (complément F1) -->
+    <string name="signup_title">Créer un compte</string>
+    <string name="signup_subtitle">Rejoignez la communauté CampusEvents en quelques secondes.</string>
+    <string name="hint_full_name">Nom complet</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="label_program">Filière</string>
+    <string name="action_signup">Créer mon compte</string>
+    <string name="signup_have_account">Déjà un compte ? Se connecter</string>
+    <string name="error_name_required">Veuillez saisir votre nom complet.</string>
+    <string name="error_email_exists">Un compte existe déjà avec cette adresse e-mail.</string>
+    <string name="error_confirm_required">Veuillez confirmer votre mot de passe.</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas.</string>
+    <string name="error_invalid_credentials">E-mail ou mot de passe incorrect.</string>
+    <string name="toast_account_created">Compte créé. Vous pouvez maintenant vous connecter.</string>
+
     <!-- F2 : Consultation des événements -->
     <string name="event_list_title">Événements</string>
     <string name="toolbar_subtitle">Bonjour, %1$s</string>

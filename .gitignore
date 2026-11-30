@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Configuration locale
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.hprof
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Journaux et paquets générés
+*.log
+*.apk
+*.aab

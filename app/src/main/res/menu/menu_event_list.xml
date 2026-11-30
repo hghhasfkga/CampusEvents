@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : menu_event_list.xml
+  Description  : Menu d'options de l'écran de consultation des événements.
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="@string/action_add_event"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_registrations"
+        android:icon="@drawable/ic_ticket"
+        android:title="@string/action_my_registrations"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:icon="@drawable/ic_person"
+        android:title="@string/action_profile"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="@string/action_logout"
+        app:showAsAction="never" />
+
+</menu>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : bg_logo.xml
+  Description  : Forme dégradée utilisée comme fond du logo de l'application.
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="45"
+        android:endColor="@color/accent"
+        android:startColor="@color/primary"
+        android:type="linear" />
+    <corners android:radius="26dp" />
+</shape>

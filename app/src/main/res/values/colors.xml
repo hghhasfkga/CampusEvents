@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : colors.xml
+  Description  : Palette de couleurs centralisée de l'application.
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="accent">#F59E0B</color>
+
+    <color name="background">#F4F5FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+
+    <color name="success">#059669</color>
+    <color name="danger">#DC2626</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="category_conference">#4F46E5</color>
+    <color name="category_atelier">#D97706</color>
+    <color name="category_sport">#059669</color>
+    <color name="category_culturel">#DB2777</color>
+</resources>

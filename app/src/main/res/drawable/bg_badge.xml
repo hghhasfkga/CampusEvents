@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : bg_badge.xml
+  Description  : Forme arrondie utilisée pour les badges de catégorie (teintée dans le code).
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/white" />
+    <corners android:radius="20dp" />
+</shape>

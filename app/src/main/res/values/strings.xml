@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet       : CampusEvents - Gestion des événements universitaires
+  Fichier      : strings.xml
+  Description  : Centralisation de tous les textes de l'application (français).
+  Responsable(s) :
+  - Ait bouhou Hamza
+  - Belkoubbi Anas
+  - Ait seddik Imane
+  - El Fanaoui Mariya
+-->
+<resources>
+    <string name="app_name">CampusEvents</string>
+
+    <!-- Textes génériques -->
+    <string name="action_back">Retour</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_share">Partager</string>
+    <string name="action_view">Voir le détail</string>
+    <string name="cd_more">Plus d’actions</string>
+    <string name="cd_logo">Logo CampusEvents</string>
+
+    <!-- F1 : Authentification -->
+    <string name="login_title">CampusEvents</string>
+    <string name="login_subtitle">Gestion des événements universitaires</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="action_login">Se connecter</string>
+    <string name="login_demo">Compte de démonstration : etudiant@emsi.ma / campus2026</string>
+    <string name="login_footer">EMSI • Développement Mobile • 2026-2027</string>
+    <string name="error_email_required">Veuillez saisir votre adresse e-mail.</string>
+    <string name="error_email_invalid">Adresse e-mail invalide.</string>
+    <string name="error_password_required">Veuillez saisir votre mot de passe.</string>
+    <string name="error_password_short">Le mot de passe doit contenir au moins 4 caractères.</string>
+    <string name="toast_welcome">Bienvenue, %1$s !</string>
+
+    <!-- F2 : Consultation des événements -->
+    <string name="event_list_title">Événements</string>
+    <string name="toolbar_subtitle">Bonjour, %1$s</string>
+    <string name="filter_label">Filtrer :</string>
+    <string name="category_all">Toutes les catégories</string>
+    <string name="category_conference">Conférence</string>
+    <string name="category_atelier">Atelier</string>
+    <string name="category_sport">Sport</string>
+    <string name="category_culturel">Culturel</string>
+    <string name="empty_events">Aucun événement dans cette catégorie.</string>
+    <string name="fab_add_event">Ajouter</string>
+    <string name="action_add_event">Ajouter un événement</string>
+    <string name="action_my_registrations">Mes inscriptions</string>
+    <string name="action_profile">Profil</string>
+    <string name="action_logout">Déconnexion</string>
+    <string name="seats_full">Complet</string>
+    <string name="event_datetime_format">%1$s • %2$s</string>
+    <plurals name="seats_remaining">
+        <item quantity="one">%1$d place restante</item>
+        <item quantity="other">%1$d places restantes</item>
+    </plurals>
+
+    <string name="share_chooser">Partager l’événement via</string>
+    <string name="share_text">%1$s — %2$s à %3$s (%4$s). Inscrivez-vous sur CampusEvents !</string>
+
+    <!-- F3 : Détail d'un événement -->
+    <string name="detail_title">Détail de l’événement</string>
+    <string name="detail_about">À propos</string>
+    <string name="action_register">S’inscrire</string>
+    <string name="action_registered">Déjà inscrit</string>
+    <plurals name="detail_seats_format">
+        <item quantity="one">%1$d place restante sur %2$d</item>
+        <item quantity="other">%1$d places restantes sur %2$d</item>
+    </plurals>
+    <string name="dialog_register_title">Confirmer l’inscription</string>
+    <string name="dialog_register_message">Voulez-vous vous inscrire à « %1$s » ?</string>
+    <string name="dialog_register_confirm">S’inscrire</string>
+    <string name="toast_registered">Inscription confirmée pour « %1$s ».</string>
+    <string name="toast_already_registered">Vous êtes déjà inscrit à cet événement.</string>
+    <string name="toast_event_full">Désolé, cet événement est complet.</string>
+    <string name="detail_not_found">Événement introuvable.</string>
+    <string name="type_onsite">Présentiel</string>
+    <string name="type_online">En ligne</string>
+
+    <!-- F4 : Ajout d'un événement -->
+    <string name="add_event_title">Nouvel événement</string>
+    <string name="hint_event_title">Titre de l’événement</string>
+    <string name="hint_location">Lieu</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_seats">Nombre de places</string>
+    <string name="label_category">Catégorie</string>
+    <string name="label_type">Format</string>
+    <string name="label_when">Date et heure</string>
+    <string name="btn_pick_date">Choisir une date</string>
+    <string name="btn_pick_time">Choisir une heure</string>
+    <string name="error_title_required">Le titre est obligatoire.</string>
+    <string name="error_location_required">Le lieu est obligatoire.</string>
+    <string name="error_description_required">La description est obligatoire.</string>
+    <string name="error_seats_invalid">Saisissez un nombre de places valide (1 à 10 000).</string>
+    <string name="error_date_required">Veuillez choisir une date.</string>
+    <string name="error_time_required">Veuillez choisir une heure.</string>
+    <string name="toast_event_added">Événement ajouté : %1$s</string>
+
+    <!-- F5 : Mes inscriptions -->
+    <string name="registrations_title">Mes inscriptions</string>
+    <plurals name="registrations_subtitle">
+        <item quantity="one">%1$d inscription</item>
+        <item quantity="other">%1$d inscriptions</item>
+    </plurals>
+    <string name="empty_registrations">Vous n’êtes inscrit à aucun événement pour le moment.</string>
+    <string name="action_unregister">Se désinscrire</string>
+    <string name="dialog_unregister_title">Se désinscrire</string>
+    <string name="dialog_unregister_message">Voulez-vous vous désinscrire de « %1$s » ?</string>
+    <string name="dialog_unregister_confirm">Se désinscrire</string>
+    <string name="toast_unregistered">Désinscription effectuée.</string>
+
+    <!-- F6 : Profil utilisateur -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_section_prefs">Préférences</string>
+    <string name="profile_notifications">Recevoir des notifications</string>
+    <string name="profile_notifications_desc">Être alerté des nouveaux événements et des rappels.</string>
+    <string name="profile_email">E-mail</string>
+    <string name="profile_logout">Se déconnecter</string>
+    <string name="dialog_logout_title">Déconnexion</string>
+    <string name="dialog_logout_message">Voulez-vous vraiment vous déconnecter de CampusEvents ?</string>
+    <string name="dialog_logout_confirm">Se déconnecter</string>
+    <string name="profile_footer">CampusEvents • TP 1 • Grp 1</string>
+    <string name="profile_about">À propos de l’application</string>
+    <string name="profile_about_text">Application de gestion des événements universitaires développée dans le cadre du module Développement Mobile (EMSI, 2026-2027).</string>
+    <string name="profile_version">Version 1.0</string>
+</resources>

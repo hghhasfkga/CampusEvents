@@ -4,10 +4,8 @@
   Fichier      : activity_event_detail.xml
   Description  : Interface de détail d'un événement (F3).
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

@@ -3,10 +3,8 @@
  * Fichier      : SignUpActivity.java
  * Description  : Création de compte (complément F1) avec validation des champs.
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents;

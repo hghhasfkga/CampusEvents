@@ -4,10 +4,8 @@
   Fichier      : activity_sign_up.xml
   Description  : Formulaire de création de compte (complément F1).
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

@@ -5,8 +5,6 @@
  * Responsable(s) :
  * - Ait bouhou Hamza
  * - Belkoubbi Anas
- * - Ait seddik Imane
- * - El Fanaoui Mariya
  */
 
 package com.example.campusevents;

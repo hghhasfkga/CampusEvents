@@ -3,10 +3,8 @@
  * Fichier      : ExampleInstrumentedTest.java
  * Description  : Test instrumenté de démonstration (package de l'application).
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents;

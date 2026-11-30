@@ -4,10 +4,8 @@
   Fichier      : themes.xml
   Description  : Thème Material 3 commun à toutes les interfaces.
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <resources xmlns:tools="http://schemas.android.com/tools">
 

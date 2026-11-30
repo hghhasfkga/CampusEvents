@@ -4,10 +4,8 @@
   Fichier      : ic_more_vert.xml
   Description  : Icône « plus d'actions » des menus contextuels (PopupMenu).
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"

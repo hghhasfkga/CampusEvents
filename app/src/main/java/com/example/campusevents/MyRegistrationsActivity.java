@@ -3,10 +3,8 @@
  * Fichier      : MyRegistrationsActivity.java
  * Description  : Liste des inscriptions (F5) avec désinscription via AlertDialog.
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents;

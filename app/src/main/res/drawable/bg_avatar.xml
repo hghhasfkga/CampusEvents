@@ -4,10 +4,8 @@
   Fichier      : bg_avatar.xml
   Description  : Forme circulaire utilisée pour l'avatar du profil utilisateur.
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="oval">

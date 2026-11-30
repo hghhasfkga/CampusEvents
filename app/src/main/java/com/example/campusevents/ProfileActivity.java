@@ -3,10 +3,8 @@
  * Fichier      : ProfileActivity.java
  * Description  : Profil utilisateur (F6) : informations, préférences et déconnexion.
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents;

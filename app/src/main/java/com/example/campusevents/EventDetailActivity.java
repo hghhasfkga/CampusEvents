@@ -3,10 +3,8 @@
  * Fichier      : EventDetailActivity.java
  * Description  : Détail d'un événement (F3) et inscription avec AlertDialog.
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents;

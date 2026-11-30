@@ -3,10 +3,8 @@
  * Fichier      : RegistrationAdapter.java
  * Description  : Adaptateur ArrayAdapter pour la liste « Mes inscriptions ».
  * Responsable(s) :
- * - Ait bouhou Hamza
- * - Belkoubbi Anas
- * - Ait seddik Imane
  * - El Fanaoui Mariya
+ * - Ait seddik Imane
  */
 
 package com.example.campusevents.adapter;

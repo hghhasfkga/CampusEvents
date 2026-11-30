@@ -4,10 +4,8 @@
   Fichier      : arrays.xml
   Description  : Listes centralisées (filières proposées à l'inscription).
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <resources>
     <string-array name="signup_programs">

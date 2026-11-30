@@ -4,10 +4,8 @@
   Fichier      : colors.xml
   Description  : Palette de couleurs centralisée de l'application.
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <resources>
     <color name="primary">#4F46E5</color>

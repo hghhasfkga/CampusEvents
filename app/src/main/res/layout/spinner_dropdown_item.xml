@@ -4,10 +4,8 @@
   Fichier      : spinner_dropdown_item.xml
   Description  : Apparence d'un élément déroulant du Spinner de filtrage.
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <TextView xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@android:id/text1"

@@ -4,10 +4,8 @@
   Fichier      : menu_registration_item.xml
   Description  : Menu contextuel (PopupMenu) associé à une inscription.
   Responsable(s) :
-  - Ait bouhou Hamza
-  - Belkoubbi Anas
-  - Ait seddik Imane
   - El Fanaoui Mariya
+  - Ait seddik Imane
 -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 

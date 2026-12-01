@@ -10,7 +10,7 @@
 package com.example.campusevents.model;
 
 /**
- * Événement affiché dans l'application (données fictives au TP 1).
+ * Événement affiché dans l'application.
  */
 public class Event {
 

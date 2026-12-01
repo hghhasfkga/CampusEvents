@@ -16,10 +16,6 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 
-/**
- * Source de données unique de l'application. Les données sont conservées en mémoire
- * pour ce premier TP (la base de données sera ajoutée dans un TP ultérieur).
- */
 public final class EventRepository {
 
     private static final String[] CATEGORIES = {
